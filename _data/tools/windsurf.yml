@@ -12,7 +12,7 @@ description: "The most intuitive AI coding experience. A next-generation IDE bui
 
 version:
   current: "2.0"
-  last_verified: "2026-04-17"
+  last_verified: "2026-11-30"
   verified_by: "@opencode"
 
 license: "Proprietary"
@@ -49,14 +49,17 @@ features:
 pricing:
   free_tier:
     available: true
-    limits: "Trial credits, then paid plans required"
+    limits: "Light daily and weekly usage allowance"
   paid_tiers:
     - name: "Pro"
-      price: "$15/month"
-      description: "500 base + unlimited rollover credits"
-    - name: "Pro Ultimate"
-      price: "$60/month"
-      description: "2000 base + unlimited rollover credits"
+      price: "$20/month"
+      description: "Daily and weekly usage allowance; subscribers who paid $15 before 19 Mar 2026 keep that price"
+    - name: "Max"
+      price: "$200/month"
+      description: "Much higher daily and weekly allowance than Pro"
+    - name: "Teams"
+      price: "$80/month (flat)"
+      description: "Shared credit pool for the team, up to 100 users"
     - name: "Enterprise"
       price: "Custom"
       description: "Team features, admin controls, custom pricing"
