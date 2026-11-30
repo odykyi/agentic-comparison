@@ -11,7 +11,7 @@ description: "The AI Code Editor. Built on VS Code with AI features including au
 
 version:
   current: "3.1"
-  last_verified: "2026-04-17"
+  last_verified: "2026-11-30"
   verified_by: "@opencode"
 
 license: "Proprietary"
@@ -46,12 +46,21 @@ pricing:
     available: true
     limits: "2,000 completions/month, 50 slow premium requests"
   paid_tiers:
-    - name: "Pro"
-      price: "$20/month"
-      description: "Unlimited completions, 500 fast premium requests/month"
-    - name: "Business"
-      price: "$40/user/month"
-      description: "Unlimited everything, admin dashboard, priority support"
+    - name: "Plus"
+      price: "$8/month"
+      description: "Cursor's own models only (sold through The X Subscription since 12 Oct 2026)"
+    - name: "Premium"
+      price: "$30/month"
+      description: "4x Plus usage, third-party models at API list price, Cloud Agents"
+    - name: "Super"
+      price: "$100/month"
+      description: "15x Plus usage"
+    - name: "Ultra"
+      price: "$200/month"
+      description: "50x Plus usage"
+    - name: "Teams"
+      price: "$30, $100 or $200/seat/month"
+      description: "Premium, Super or Ultra seats; legacy Pro ($20) and Business ($40) are no longer sold to new customers"
 
 commands:
   - name: "chat"
