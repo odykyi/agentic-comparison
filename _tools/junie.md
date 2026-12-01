@@ -2,7 +2,7 @@
 layout: tool
 tool_name: "Junie"
 tool_slug: junie
-tool_logo: /assets/images/tools/junie.png
+tool_logo: /assets/images/tools/junie.svg
 tool_repo: jetbrains/junie
 tool_website: https://www.jetbrains.com/junie
 tool_command: junie

@@ -2,7 +2,7 @@
 layout: tool
 tool_name: "Google Antigravity"
 tool_slug: google-antigravity
-tool_logo: /assets/images/tools/google-antigravity.png
+tool_logo: /assets/images/tools/google-antigravity.svg
 tool_repo: google/antigravity
 tool_website: https://idx.google.com
 tool_command: antigravity

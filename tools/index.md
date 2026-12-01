@@ -83,8 +83,8 @@ description: Detailed profiles of each AI agentic coding tool. Compare 9 AI codi
           <a href="{{ '/features/' | relative_url }}" class="btn btn-primary btn-lg">
             Feature Comparison
           </a>
-          <a href="{{ '/commands/' | relative_url }}" class="btn btn-outline-dark btn-lg">
-            Command Reference
+          <a href="{{ '/pricing/' | relative_url }}" class="btn btn-outline-dark btn-lg">
+            Pricing
           </a>
         </div>
       </div>

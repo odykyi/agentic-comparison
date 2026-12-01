@@ -2,7 +2,7 @@
 layout: tool
 tool_name: "Cursor"
 tool_slug: cursor
-tool_logo: /assets/images/tools/cursor.png
+tool_logo: /assets/images/tools/cursor.svg
 tool_repo: getcursor/cursor
 tool_website: https://www.cursor.com
 tool_command: cursor
