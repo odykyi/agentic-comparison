@@ -50,6 +50,8 @@ function initSearch() {
 
   if (!searchInput) return;
 
+  const BASE = (document.querySelector('meta[name="site-baseurl"]') || {}).content || "";
+
   // Handle Enter key to navigate to search or a specific page
   searchInput.addEventListener("keydown", function (e) {
     if (e.key === "Enter") {
@@ -58,24 +60,24 @@ function initSearch() {
 
       // Simple navigation based on search terms
       if (query.includes("command") || query.includes("cmd")) {
-        window.location.href = "/agentic-comparison/commands/";
+        window.location.href = BASE + "/features/";
       } else if (query.includes("feature")) {
-        window.location.href = "/agentic-comparison/features/";
+        window.location.href = BASE + "/features/";
       } else if (query.includes("price") || query.includes("cost")) {
-        window.location.href = "/agentic-comparison/pricing/";
+        window.location.href = BASE + "/pricing/";
       } else if (query.includes("mcp")) {
-        window.location.href = "/agentic-comparison/mcp/";
+        window.location.href = BASE + "/mcp/";
       } else if (query.includes("opencode")) {
-        window.location.href = "/agentic-comparison/tools/opencode/";
+        window.location.href = BASE + "/tools/opencode/";
       } else if (query.includes("codex")) {
-        window.location.href = "/agentic-comparison/tools/codex/";
+        window.location.href = BASE + "/tools/codex/";
       } else if (query.includes("claude")) {
-        window.location.href = "/agentic-comparison/tools/claude_code/";
+        window.location.href = BASE + "/tools/claude_code/";
       } else if (query.includes("copilot")) {
-        window.location.href = "/agentic-comparison/tools/copilot_cli/";
+        window.location.href = BASE + "/tools/copilot_cli/";
       } else {
         // Default to tools page
-        window.location.href = "/agentic-comparison/tools/";
+        window.location.href = BASE + "/tools/";
       }
     }
   });
