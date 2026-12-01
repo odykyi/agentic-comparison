@@ -72,9 +72,9 @@ function initSearch() {
       } else if (query.includes("codex")) {
         window.location.href = BASE + "/tools/codex/";
       } else if (query.includes("claude")) {
-        window.location.href = BASE + "/tools/claude_code/";
+        window.location.href = BASE + "/tools/claude-code/";
       } else if (query.includes("copilot")) {
-        window.location.href = BASE + "/tools/copilot_cli/";
+        window.location.href = BASE + "/tools/copilot-cli/";
       } else {
         // Default to tools page
         window.location.href = BASE + "/tools/";

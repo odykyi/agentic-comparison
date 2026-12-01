@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About
+permalink: /about/
 description: What Agentic Comparison is and how the data is kept up to date.
 ---
 

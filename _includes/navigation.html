@@ -102,7 +102,7 @@
             <li>
               <a
                 class="dropdown-item"
-                href="{{ '/tools/' | append: 'claude_code/' | relative_url }}"
+                href="{{ '/tools/' | append: 'claude_code' | replace: '_', '-' | append: '/' | relative_url }}"
                 >Claude Code</a
               >
             </li>
